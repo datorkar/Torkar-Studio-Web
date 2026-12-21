@@ -1,0 +1,25 @@
+{{ define "main" }}
+<article class="prose">
+  <header>
+    <h1>{{ .Title }}</h1>
+    {{ if eq .Section "blog" }}
+      <p class="meta"><time>{{ .Date.Format "January 2, 2006" }}</time> · {{ .ReadingTime }} min
+      {{ range .Params.tags }} · <a href="{{ "tags/" | relURL }}{{ . | urlize }}/">#{{ . }}</a>{{ end }}</p>
+    {{ else if eq .Section "work" }}
+      <dl class="facts">
+        {{ with .Params.client }}<div><dt>Client</dt><dd>{{ . }}</dd></div>{{ end }}
+        {{ with .Params.role }}<div><dt>Role</dt><dd>{{ . }}</dd></div>{{ end }}
+        {{ with .Params.tools }}<div><dt>Tools</dt><dd>{{ delimit . ", " }}</dd></div>{{ end }}
+      </dl>
+      {{ with .Params.cover }}<img class="cover" src="{{ . | relURL }}" alt="">{{ end }}
+    {{ end }}
+  </header>
+  {{ .Content }}
+  {{ if eq .Section "blog" }}
+  <nav class="pager">
+    {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ else }}<span></span>{{ end }}
+    {{ with .NextInSection }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+  </nav>
+  {{ end }}
+</article>
+{{ end }}

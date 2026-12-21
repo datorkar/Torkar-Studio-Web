@@ -1,0 +1,43 @@
+baseURL = "https://example.com/"   # <- change to your domain
+locale = "en-US"
+title = "Your Name — Technical Artist"
+enableRobotsTXT = true
+
+[params]
+  name = "Your Name"
+  role = "Senior Technical Artist · Unreal Engine"
+  description = "Freelance technical art: shaders, tools, pipelines and performance for Unreal Engine."
+  email = "hello@example.com"
+  available = true            # shows "Available for work" badge
+  [params.social]
+    linkedin = "https://linkedin.com/in/yourname"
+    artstation = "https://artstation.com/yourname"
+    github = "https://github.com/yourname"
+    mastodon = ""
+    bluesky = ""
+
+[taxonomies]
+  tag = "tags"
+
+[menus]
+  [[menus.main]]
+    name = "Work"
+    pageRef = "/work"
+    weight = 10
+  [[menus.main]]
+    name = "Blog"
+    pageRef = "/blog"
+    weight = 20
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 30
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+
+[markup.goldmark.renderer]
+  unsafe = true               # allows raw HTML (e.g. video embeds) in markdown
+[markup.highlight]
+  style = "github-dark"

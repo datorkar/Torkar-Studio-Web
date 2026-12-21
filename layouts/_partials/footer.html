@@ -1,0 +1,8 @@
+<footer class="site-footer wrap">
+  <div>© {{ now.Year }} {{ site.Params.name }}</div>
+  <div class="links">
+    <a href="mailto:{{ site.Params.email }}">Email</a>
+    {{ range $k, $v := site.Params.social }}{{ with $v }}<a href="{{ . }}" rel="me noopener">{{ index (dict "linkedin" "LinkedIn" "github" "GitHub" "artstation" "ArtStation" "mastodon" "Mastodon" "bluesky" "Bluesky") $k | default ($k | title) }}</a>{{ end }}{{ end }}
+    <a href="{{ "blog/index.xml" | relURL }}">RSS</a>
+  </div>
+</footer>

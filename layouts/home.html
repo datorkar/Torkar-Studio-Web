@@ -1,0 +1,23 @@
+{{ define "main" }}
+<section class="hero">
+  {{ if site.Params.available }}<span class="badge">● Available for freelance work</span>{{ end }}
+  <h1>{{ site.Params.role }}</h1>
+  <div class="lead">{{ .Content }}</div>
+  <div class="cta">
+    <a class="btn" href="mailto:{{ site.Params.email }}">Get in touch</a>
+    <a class="btn ghost" href="{{ "work/" | relURL }}">See work</a>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Selected work <a href="{{ "work/" | relURL }}">all →</a></h2>
+  <div class="grid">
+    {{ range first 4 (where site.RegularPages "Section" "work").ByWeight }}{{ partial "work-card.html" . }}{{ end }}
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Latest notes <a href="{{ "blog/" | relURL }}">all →</a></h2>
+  {{ partial "post-list.html" (first 5 (where site.RegularPages "Section" "blog")) }}
+</section>
+{{ end }}

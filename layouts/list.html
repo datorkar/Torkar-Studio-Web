@@ -1,0 +1,16 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ with .Description }}<p class="muted">{{ . }}</p>{{ end }}
+{{ .Content }}
+{{ if eq .Section "work" }}
+  <div class="grid">{{ range .Pages.ByWeight }}{{ partial "work-card.html" . }}{{ end }}</div>
+{{ else }}
+  {{ if eq .Section "blog" }}
+  <p class="tag-cloud">{{ range site.Taxonomies.tags.ByCount }}<a href="{{ .Page.RelPermalink }}">#{{ .Page.Title }} <small>{{ .Count }}</small></a> {{ end }}</p>
+  {{ end }}
+  {{ range .Pages.GroupByDate "2006" }}
+    <h2 class="year">{{ .Key }}</h2>
+    {{ partial "post-list.html" .Pages }}
+  {{ end }}
+{{ end }}
+{{ end }}
