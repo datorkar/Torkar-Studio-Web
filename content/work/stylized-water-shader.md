@@ -1,5 +1,6 @@
 ---
 title: "Stylized Water Shader"
+draft: true
 date: 2026-03-15
 summary: "A single master material for rivers, lakes and ocean with Substrate support and LODed features."
 client: "Personal R&D"

@@ -2,6 +2,7 @@
   <a class="logo" href="{{ "/" | relURL }}">{{ site.Params.name }}</a>
   <nav>
     {{ range site.Menus.main }}
+      {{ if and (eq .Name "Work") (not (where site.RegularPages "Section" "work")) }}{{ continue }}{{ end }}
       <a href="{{ .URL }}"{{ if or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }} class="active"{{ end }}>{{ .Name }}</a>
     {{ end }}
   </nav>

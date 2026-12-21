@@ -1,20 +1,23 @@
 {{ define "main" }}
+{{ $work := where site.RegularPages "Section" "work" }}
 <section class="hero">
   {{ if site.Params.available }}<span class="badge">● Available for freelance work</span>{{ end }}
   <h1>{{ site.Params.role }}</h1>
   <div class="lead">{{ .Content }}</div>
   <div class="cta">
     <a class="btn" href="mailto:{{ site.Params.email }}">Get in touch</a>
-    <a class="btn ghost" href="{{ "work/" | relURL }}">See work</a>
+    {{ if $work }}<a class="btn ghost" href="{{ "work/" | relURL }}">See work</a>{{ end }}
   </div>
 </section>
 
+{{ if $work }}
 <section>
   <h2 class="section-title">Selected work <a href="{{ "work/" | relURL }}">all →</a></h2>
   <div class="grid">
-    {{ range first 4 (where site.RegularPages "Section" "work").ByWeight }}{{ partial "work-card.html" . }}{{ end }}
+    {{ range first 4 $work.ByWeight }}{{ partial "work-card.html" . }}{{ end }}
   </div>
 </section>
+{{ end }}
 
 <section>
   <h2 class="section-title">Latest notes <a href="{{ "blog/" | relURL }}">all →</a></h2>

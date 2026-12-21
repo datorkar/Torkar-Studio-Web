@@ -1,5 +1,6 @@
 ---
 title: "Procedural Foliage Toolkit"
+draft: true
 date: 2026-06-01
 summary: "PCG-driven biome scattering with artist-friendly controls, cutting set-dressing time by 60%."
 client: "Example Studio"

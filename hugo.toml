@@ -1,18 +1,18 @@
-baseURL = "https://example.com/"   # <- change to your domain
+baseURL = "https://datorkar.github.io/Torkar-Studio-Web/"   # change if you add a custom domain
 locale = "en-US"
-title = "Your Name — Technical Artist"
+title = "Torkar Studio — Daniel Torkar, Technical Artist"
 enableRobotsTXT = true
 
 [params]
-  name = "Your Name"
+  name = "Torkar Studio"
   role = "Senior Technical Artist · Unreal Engine"
   description = "Freelance technical art: shaders, tools, pipelines and performance for Unreal Engine."
-  email = "hello@example.com"
+  email = "daniel@torkar.studio"
   available = true            # shows "Available for work" badge
   [params.social]
-    linkedin = "https://linkedin.com/in/yourname"
-    artstation = "https://artstation.com/yourname"
-    github = "https://github.com/yourname"
+    linkedin = ""
+    artstation = ""
+    github = "https://github.com/datorkar"
     mastodon = ""
     bluesky = ""
 

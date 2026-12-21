@@ -2,10 +2,10 @@
 title: "About"
 ---
 
-## Hi, I'm Your Name
+## Hi, I'm Daniel Torkar
 
-Senior Technical Artist with N years in games, specialised in Unreal Engine.
-Previously at Studio A and Studio B, shipping titles on PC and console.
+Senior Technical Artist in game development, specialised in Unreal Engine.
+I freelance as Torkar Studio.
 
 ## What I do
 
@@ -17,5 +17,5 @@ Previously at Studio A and Studio B, shipping titles on PC and console.
 
 ## Working together
 
-Remote, contract or fixed-scope. Get in touch at [hello@example.com](mailto:hello@example.com)
+Remote, contract or fixed-scope. Get in touch at [daniel@torkar.studio](mailto:daniel@torkar.studio)
 with a short description of the project and timeline.
