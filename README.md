@@ -12,13 +12,13 @@ hugo server -D        # http://localhost:1313, live-reloads, -D shows drafts
 ## 2. Make it yours
 | What | Where |
 |---|---|
-| Name, role, email, social links, domain, "available" badge | `hugo.toml` |
+| Name, role, email, social links, domain | `hugo.toml` |
 | Home intro paragraph | `content/_index.md` |
 | About / services page | `content/about.md` |
 | Projects | `content/work/*.md` (`weight` = order, lower first) |
 | Blog posts | `content/blog/*.md` |
 | Images | `static/images/` → reference as `/images/file.jpg` |
-| Colours, fonts, spacing | `assets/css/main.css` (variables at the top) |
+| Look | `assets/css/main.css` |
 | HTML structure | `layouts/` |
 
 ## 3. Write a post

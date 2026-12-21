@@ -1,14 +1,13 @@
-baseURL = "https://datorkar.github.io/Torkar-Studio-Web/"   # change if you add a custom domain
+baseURL = "https://torkar.studio/"
 locale = "en-US"
-title = "Torkar Studio — Daniel Torkar, Technical Artist"
+title = "Torkar Studio"
 enableRobotsTXT = true
 
 [params]
   name = "Torkar Studio"
-  role = "Senior Technical Artist · Unreal Engine"
+  role = "Technical artist, Unreal Engine"
   description = "Freelance technical art: shaders, tools, pipelines and performance for Unreal Engine."
   email = "daniel@torkar.studio"
-  available = true            # shows "Available for work" badge
   [params.social]
     linkedin = ""
     artstation = ""
@@ -40,4 +39,4 @@ enableRobotsTXT = true
 [markup.goldmark.renderer]
   unsafe = true               # allows raw HTML (e.g. video embeds) in markdown
 [markup.highlight]
-  style = "github-dark"
+  style = "bw"

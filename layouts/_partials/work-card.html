@@ -1,8 +1,0 @@
-<a class="card" href="{{ .RelPermalink }}">
-  {{ with .Params.cover }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
-  <div class="card-body">
-    <h3>{{ .Title }}</h3>
-    <p>{{ .Summary | plainify }}</p>
-    {{ with .Params.tools }}<div class="chips">{{ range . }}<span>{{ . }}</span>{{ end }}</div>{{ end }}
-  </div>
-</a>

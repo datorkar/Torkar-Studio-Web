@@ -9,11 +9,11 @@ I freelance as Torkar Studio.
 
 ## What I do
 
-- **Materials & shaders** — master material systems, HLSL custom nodes, Substrate
-- **Tools & automation** — Editor Utility Widgets, Python, Blueprint & C++ editor tooling, PCG
-- **VFX** — Niagara systems, GPU simulations
-- **Performance** — profiling (Unreal Insights, RenderDoc), shader complexity, Nanite/Lumen budgets
-- **Pipeline** — DCC → Unreal workflows, Houdini/Blender integration, asset validation
+- **Materials & shaders**: master material systems, HLSL custom nodes, Substrate
+- **Tools & automation**: Editor Utility Widgets, Python, Blueprint & C++ editor tooling, PCG
+- **VFX**: Niagara systems, GPU simulations
+- **Performance**: profiling (Unreal Insights, RenderDoc), shader complexity, Nanite/Lumen budgets
+- **Pipeline**: DCC to Unreal workflows, Houdini/Blender integration, asset validation
 
 ## Working together
 

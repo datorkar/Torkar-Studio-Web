@@ -1,4 +1,4 @@
 ---
 title: "Notes"
-description: "Short thoughts on game development, rendering, engines, AI — and occasionally the wider world."
+description: "Short notes on game development, rendering, engines, AI, and sometimes other things."
 ---

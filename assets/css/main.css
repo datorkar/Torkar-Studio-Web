@@ -1,78 +1,15 @@
-:root {
-  --bg: #0f1115; --bg2: #171a21; --fg: #e6e8ee; --muted: #8b93a7;
-  --accent: #7aa2ff; --accent2: #c792ea; --line: #262a35;
-  --mono: ui-monospace, "JetBrains Mono", SFMono-Regular, Menlo, monospace;
-  --sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
-}
-@media (prefers-color-scheme: light) {
-  :root { --bg:#fafafa; --bg2:#fff; --fg:#16181d; --muted:#5d6475; --accent:#2f5bea; --accent2:#8a3ffc; --line:#e4e6eb; }
-}
-* { box-sizing: border-box; }
-html { font-size: 17px; }
-body { margin:0; background:var(--bg); color:var(--fg); font-family:var(--sans); line-height:1.65; }
-a { color: var(--accent); text-decoration: none; }
-a:hover { text-decoration: underline; }
-img { max-width: 100%; height: auto; border-radius: 8px; }
-.wrap { max-width: 980px; margin: 0 auto; padding: 0 1.25rem; }
-main.wrap { min-height: 70vh; padding-top: 1rem; padding-bottom: 4rem; }
-
-.site-header { display:flex; justify-content:space-between; align-items:center; padding-top:1.5rem; padding-bottom:1.5rem; }
-.logo { font-family:var(--mono); font-weight:700; color:var(--fg); }
-nav a { margin-left:1.25rem; color:var(--muted); }
-nav a.active, nav a:hover { color:var(--fg); text-decoration:none; }
-
-.hero { padding: 3rem 0 2.5rem; }
-.hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height:1.1; margin:.6rem 0 1rem;
-  background: linear-gradient(90deg, var(--fg), var(--accent2)); -webkit-background-clip:text; background-clip:text; color:transparent; }
-.lead { font-size:1.15rem; color:var(--muted); max-width:42rem; }
-.lead strong { color: var(--fg); }
-.badge { font-family:var(--mono); font-size:.8rem; color:#4ade80; border:1px solid var(--line); padding:.25rem .7rem; border-radius:99px; }
-.cta { margin-top:1.75rem; display:flex; gap:.75rem; flex-wrap:wrap; }
-.btn { background:var(--accent); color:#fff; padding:.6rem 1.2rem; border-radius:8px; font-weight:600; }
-.btn.ghost { background:transparent; color:var(--fg); border:1px solid var(--line); }
-.btn:hover { text-decoration:none; filter:brightness(1.1); }
-
-.section-title { display:flex; justify-content:space-between; align-items:baseline; font-size:1.1rem;
-  font-family:var(--mono); text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin-top:3rem;
-  border-bottom:1px solid var(--line); padding-bottom:.5rem; }
-.section-title a { font-size:.85rem; text-transform:none; letter-spacing:0; }
-
-.grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap:1.25rem; margin-top:1.25rem; }
-.card { background:var(--bg2); border:1px solid var(--line); border-radius:12px; overflow:hidden; color:var(--fg); transition:transform .15s, border-color .15s; }
-.card:hover { transform:translateY(-3px); border-color:var(--accent); text-decoration:none; }
-.card img { border-radius:0; aspect-ratio:16/9; object-fit:cover; width:100%; display:block; }
-.card-body { padding:1rem 1.1rem 1.2rem; }
-.card h3 { margin:0 0 .35rem; font-size:1.05rem; }
-.card p { margin:0; color:var(--muted); font-size:.92rem; }
-.chips { margin-top:.75rem; display:flex; flex-wrap:wrap; gap:.35rem; }
-.chips span { font-family:var(--mono); font-size:.72rem; color:var(--muted); border:1px solid var(--line); padding:.1rem .5rem; border-radius:6px; }
-
-.posts { list-style:none; padding:0; margin:1rem 0; }
-.posts li { display:flex; gap:1rem; padding:.45rem 0; align-items:baseline; flex-wrap:wrap; }
-.posts time { font-family:var(--mono); font-size:.82rem; color:var(--muted); min-width:7.5rem; }
-.posts .tags { font-family:var(--mono); font-size:.75rem; color:var(--muted); }
-.year { font-family:var(--mono); color:var(--muted); font-size:1rem; margin-top:2rem; }
-.tag-cloud a { font-family:var(--mono); font-size:.85rem; margin-right:.6rem; }
-.muted { color: var(--muted); }
-
-.prose { max-width: 44rem; }
-.prose h1 { font-size:2.1rem; line-height:1.2; margin-bottom:.4rem; }
-.prose h2 { margin-top:2.2rem; }
-.meta { font-family:var(--mono); font-size:.85rem; color:var(--muted); }
-.facts { display:flex; gap:2rem; flex-wrap:wrap; margin:1rem 0 1.5rem; }
-.facts dt { font-family:var(--mono); font-size:.72rem; text-transform:uppercase; color:var(--muted); }
-.facts dd { margin:0; }
-.cover { margin-bottom:1.5rem; }
-.prose pre { background:#0b0d12; padding:1rem; border-radius:8px; overflow-x:auto; font-size:.85rem; border:1px solid var(--line); }
-.prose code { font-family:var(--mono); font-size:.9em; }
-.prose :not(pre) > code { background:var(--bg2); padding:.1em .35em; border-radius:4px; border:1px solid var(--line); }
-.prose blockquote { border-left:3px solid var(--accent2); margin:1.5rem 0; padding:.2rem 1rem; color:var(--muted); }
-.video { position:relative; aspect-ratio:16/9; margin:1.5rem 0; }
-.video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; border-radius:8px; }
-.pager { display:flex; justify-content:space-between; gap:1rem; margin-top:3rem; padding-top:1rem; border-top:1px solid var(--line); font-size:.92rem; }
-
-.site-footer { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; padding-top:2rem; padding-bottom:2.5rem;
-  border-top:1px solid var(--line); color:var(--muted); font-size:.88rem; }
-.site-footer .links a { margin-left:1rem; color:var(--muted); }
-.site-footer .links a:hover { color:var(--fg); }
-@media (max-width: 600px) { nav a { margin-left:.9rem; } .site-footer .links a { margin:0 1rem 0 0; } }
+/* Deliberately plain: close to browser defaults. */
+:root { color-scheme: light dark; }
+body { max-width: 40rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; font-family: Georgia, "Times New Roman", serif; }
+header nav a { margin-right: 1rem; }
+.logo { font-weight: bold; margin-right: 2rem; }
+nav a.active { font-weight: bold; }
+img { max-width: 100%; height: auto; }
+pre { overflow-x: auto; padding: .75rem; border: 1px solid #888; font-size: .85rem; }
+footer { margin-top: 3rem; }
+footer a { margin-right: 1rem; }
+dl div { display: flex; gap: .5rem; }
+dd { margin: 0; }
+.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2rem; }
+.video { aspect-ratio: 16 / 9; }
+.video iframe { width: 100%; height: 100%; border: 0; }

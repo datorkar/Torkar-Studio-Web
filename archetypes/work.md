@@ -5,7 +5,7 @@ summary: ""
 client: ""
 role: ""
 tools: []
-cover: "/images/placeholder.svg"
+cover: ""
 weight: 10
 draft: true
 ---
