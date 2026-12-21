@@ -39,4 +39,4 @@ enableRobotsTXT = true
 [markup.goldmark.renderer]
   unsafe = true               # allows raw HTML (e.g. video embeds) in markdown
 [markup.highlight]
-  style = "bw"
+  style = "github-dark"

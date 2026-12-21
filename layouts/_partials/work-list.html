@@ -1,5 +1,0 @@
-<ul>
-  {{ range . }}
-  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Summary }}: {{ . | plainify }}{{ end }}</li>
-  {{ end }}
-</ul>

@@ -1,9 +1,9 @@
 {{ define "main" }}
 <h1>{{ .Title }}</h1>
-{{ with .Description }}<p>{{ . }}</p>{{ end }}
+{{ with .Description }}<p class="muted">{{ . }}</p>{{ end }}
 {{ .Content }}
 {{ if eq .Section "work" }}
-  {{ partial "work-list.html" .Pages.ByWeight }}
+  <div class="grid">{{ range .Pages.ByWeight }}{{ partial "work-card.html" . }}{{ end }}</div>
 {{ else }}
   {{ if eq .Section "blog" }}
   <p class="tag-cloud">{{ range site.Taxonomies.tags.ByCount }}<a href="{{ .Page.RelPermalink }}">#{{ .Page.Title }} <small>{{ .Count }}</small></a> {{ end }}</p>
