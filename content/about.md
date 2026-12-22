@@ -4,18 +4,24 @@ title: "About"
 
 ## Hi, I'm Daniel Torkar
 
-Senior Technical Artist in game development, specialised in Unreal Engine.
-I freelance as Torkar Studio.
+I'm a senior technical artist in game development, specialised in Unreal Engine.
+Torkar Studio is the name I publish under.
 
-## What I do
+## Optimization
 
-- **Materials & shaders**: master material systems, HLSL custom nodes, Substrate
-- **Tools & automation**: Editor Utility Widgets, Python, Blueprint & C++ editor tooling, PCG
-- **VFX**: Niagara systems, GPU simulations
-- **Performance**: profiling (Unreal Insights, RenderDoc), shader complexity, Nanite/Lumen budgets
-- **Pipeline**: DCC to Unreal workflows, Houdini/Blender integration, asset validation
+Keeping games within their performance budgets: profiling with Unreal Insights and RenderDoc,
+material and shader cost, Nanite and Lumen budgets, Blueprint and animation performance.
 
-## Working together
+## Workflow efficiency
 
-Remote, contract or fixed-scope. Get in touch at [daniel@torkar.studio](mailto:daniel@torkar.studio)
-with a short description of the project and timeline.
+Making day-to-day work faster and less error-prone: editor tools in Blueprint, Python and C++,
+PCG, asset validation, and pipelines from Houdini and Blender into Unreal.
+
+## Artistic quality
+
+Getting the intended look on screen within those budgets: master materials, HLSL, Substrate
+and Niagara effects.
+
+## Contact
+
+You can reach me at [daniel@torkar.studio](mailto:daniel@torkar.studio).

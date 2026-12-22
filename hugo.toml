@@ -6,7 +6,7 @@ enableRobotsTXT = true
 [params]
   name = "Torkar Studio"
   role = "Technical artist, Unreal Engine"
-  description = "Freelance technical art: shaders, tools, pipelines and performance for Unreal Engine."
+  description = "Daniel Torkar, technical artist: optimization, workflow efficiency and artistic quality in Unreal Engine."
   email = "daniel@torkar.studio"
   [params.social]
     linkedin = ""
