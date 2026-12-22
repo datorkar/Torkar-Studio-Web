@@ -2,8 +2,11 @@
 title: "Claude made a tiny kanban board for me"
 date: 2026-12-22T15:51:36Z
 summary: "A small desktop kanban board with one sentence per card."
+cover: "/images/tiny-kanban.png"
 tags: ["tools", "ai"]
 ---
+![Tiny Kanban board in dark mode](/images/tiny-kanban.png)
+
 I kept getting annoyed by small things. Teams Planner is slow. Sticky notes don't have checkboxes. Jira is also slow, and way too involved when I just want to remember what I'm doing today. Whenever I needed to know how long I'd spent on something, I had to work it out myself afterwards.
 
 So I made Claude make Tiny Kanban. It's a small desktop kanban board with one sentence per card.
