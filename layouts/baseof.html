@@ -20,5 +20,10 @@
   {{ partial "header.html" . }}
   <main class="wrap">{{ block "main" . }}{{ end }}</main>
   {{ partial "footer.html" . }}
+  <script>
+    // shift the top strip sideways as the page scrolls
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches)
+      addEventListener("scroll", () => document.body.style.setProperty("--strip", scrollY * 0.25 + "px"), { passive: true });
+  </script>
 </body>
 </html>

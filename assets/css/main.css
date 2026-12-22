@@ -77,8 +77,9 @@ nav a.active, nav a:hover { color:var(--fg); text-decoration:none; }
 .logo img { display:block; height:56px; width:auto; border-radius:0; }
 
 /* brand accent, taken from the logo's sphere */
-body::before { content:""; display:block; height:3px;
-  background:linear-gradient(90deg,#e8e337,#e8892f,#e0342f,#8a4fa8,#32a9dc,#62c46a); }
+body::before { content:""; position:fixed; z-index:10; top:0; left:0; right:0; height:3px;
+  background:linear-gradient(90deg,#e8e337,#e8892f,#e0342f,#8a4fa8,#32a9dc,#62c46a,#e8e337);
+  background-size:1200px 100%; background-position-x:var(--strip,0px); }
 .site-header { border-bottom:1px solid var(--line); }
 .hero { padding:3.5rem 0 2rem; }
 .lead { font-size:1.35rem; line-height:1.55; color:var(--fg); max-width:40rem; }
