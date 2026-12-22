@@ -10,10 +10,10 @@ enableRobotsTXT = true
   email = "daniel@torkar.studio"
   [params.social]
     linkedin = ""
-    artstation = ""
+    artstation = "https://www.artstation.com/danieltorkar"
     github = "https://github.com/datorkar"
     mastodon = ""
-    bluesky = ""
+    bluesky = "https://bsky.app/profile/torkar.studio"
 
 [taxonomies]
   tag = "tags"
