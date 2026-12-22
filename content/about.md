@@ -16,6 +16,7 @@ material and shader cost, Nanite and Lumen budgets, Blueprint and animation perf
 
 Making day-to-day work faster and less error-prone: editor tools in Blueprint, Python and C++,
 PCG, asset validation, and pipelines from Houdini and Blender into Unreal.
+I also use AI for building tools and for analysis.
 
 ## Artistic quality
 
