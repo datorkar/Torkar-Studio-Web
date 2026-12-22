@@ -1,5 +1,6 @@
 ---
 title: "About"
+portrait: true
 ---
 
 ## Hi, I'm Daniel Torkar

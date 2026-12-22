@@ -2,6 +2,7 @@
 <article class="prose">
   <header>
     <h1>{{ .Title }}</h1>
+    {{ if .Params.portrait }}<img class="portrait right" src="{{ "images/daniel.jpg" | relURL }}" alt="Daniel Torkar" width="560" height="560">{{ end }}
     {{ if eq .Section "blog" }}
       <p class="meta"><time>{{ .Date.Format "January 2, 2006" }}</time> · {{ .ReadingTime }} min
       {{ range .Params.tags }} · <a href="{{ "tags/" | relURL }}{{ . | urlize }}/">#{{ . }}</a>{{ end }}</p>

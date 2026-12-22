@@ -2,11 +2,14 @@
 {{ $work := where site.RegularPages "Section" "work" }}
 {{ $posts := where site.RegularPages "Section" "blog" }}
 <section class="hero">
+  <div>
   <div class="lead">{{ .Content }}</div>
   <div class="cta">
     <a class="btn" href="mailto:{{ site.Params.email }}">Get in touch</a>
     <a class="btn ghost" href="{{ "about/" | relURL }}">About</a>
   </div>
+  </div>
+  <img class="portrait" src="{{ "images/daniel.jpg" | relURL }}" alt="Daniel Torkar" width="560" height="560">
 </section>
 {{ with .Params.focus }}
 <section class="focus">

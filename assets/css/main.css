@@ -94,3 +94,8 @@ body::before { content:""; display:block; height:3px;
 .prose { margin:0 auto; }
 .prose img { display:block; margin:1.25rem auto; border:1px solid var(--line); }
 @media (max-width:700px) { .focus { grid-template-columns:1fr; } }
+.hero { display:flex; align-items:center; justify-content:space-between; gap:3rem; }
+.portrait { width:260px; height:auto; flex:none; border-radius:50%; border:1px solid var(--line); }
+.prose .portrait.right { float:right; width:200px; margin:.5rem 0 1rem 1.5rem; }
+@media (max-width:700px) { .hero { flex-direction:column-reverse; align-items:flex-start; gap:1.5rem; }
+  .portrait { width:180px; } .prose .portrait.right { float:none; display:block; margin:1rem 0; width:180px; } }
