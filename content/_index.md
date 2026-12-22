@@ -11,7 +11,7 @@ focus:
     text: "Materials and effects that hold the intended look."
     link: "artistic-quality"
 ---
-I'm Daniel Torkar, a senior technical artist publishing as Torkar Studio.
+I'm Daniel Torkar, a senior technical artist working as Torkar Studio.
 I work on optimization, workflow efficiency and artistic quality in Unreal Engine.
 
 That work draws on materials and shaders, tools, Blueprints, animation, Niagara and art pipelines,

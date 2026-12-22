@@ -6,7 +6,7 @@ portrait: true
 ## Hi, I'm Daniel Torkar
 
 I'm a senior technical artist in game development, specialised in Unreal Engine.
-Torkar Studio is the name I publish under.
+Torkar Studio is the name I work under.
 
 ## Optimization
 
