@@ -7,7 +7,7 @@ tags: ["tools", "ai"]
 ---
 ![Tiny Kanban board in dark mode](/images/tiny-kanban.png)
 
-I kept getting annoyed at planners, trackers, kanban boards, and lists. Teams Planner is slow. Sticky notes don't have checkboxes. Jira is also slow, and way too involved when I just want to remember what I'm doing today. Whenever I needed to know how long I'd spent on something, I had to work it out myself afterwards.
+I kept getting annoyed at planners, trackers, kanban boards, and lists. Teams Planner is slow. Sticky Notes doesn't have checkboxes. Jira is also slow, and way too involved when I just want to remember what I'm doing today. Whenever I needed to know how long I'd spent on something, I had to work it out myself afterwards.
 
 So I made Claude make Tiny Kanban. It's a small desktop kanban board with one sentence per card.
 
