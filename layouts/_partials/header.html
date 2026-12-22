@@ -1,5 +1,5 @@
 <header class="site-header wrap">
-  <a class="logo" href="{{ site.Home.RelPermalink }}">{{ site.Params.name }}</a>
+  <a class="logo" href="{{ site.Home.RelPermalink }}"><img src="{{ "images/logo.png" | relURL }}" alt="{{ site.Params.name }}"></a>
   <nav>
     {{ range site.Menus.main }}
       {{ if and (eq .Name "Work") (not (where site.RegularPages "Section" "work")) }}{{ continue }}{{ end }}

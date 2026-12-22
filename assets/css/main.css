@@ -74,3 +74,4 @@ nav a.active, nav a:hover { color:var(--fg); text-decoration:none; }
 .site-footer .links a { margin-left:1rem; color:var(--muted); }
 .site-footer .links a:hover { color:var(--fg); }
 @media (max-width: 600px) { nav a { margin-left:.9rem; } .site-footer .links a { margin:0 1rem 0 0; } }
+.logo img { display:block; height:56px; width:auto; border-radius:0; }
