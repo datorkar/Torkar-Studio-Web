@@ -1,5 +1,5 @@
 <a class="card" href="{{ .RelPermalink }}">
-  {{ with .Params.cover }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+  {{ with .Params.cover }}<img src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" loading="lazy">{{ end }}
   <div class="card-body">
     <h3>{{ .Title }}</h3>
     <p>{{ .Summary | plainify }}</p>

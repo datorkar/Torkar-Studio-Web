@@ -11,7 +11,7 @@
         {{ with .Params.role }}<div><dt>Role</dt><dd>{{ . }}</dd></div>{{ end }}
         {{ with .Params.tools }}<div><dt>Tools</dt><dd>{{ delimit . ", " }}</dd></div>{{ end }}
       </dl>
-      {{ with .Params.cover }}<img class="cover" src="{{ . | relURL }}" alt="">{{ end }}
+      {{ with .Params.cover }}<img class="cover" src="{{ strings.TrimPrefix "/" . | relURL }}" alt="">{{ end }}
     {{ end }}
   </header>
   {{ .Content }}
