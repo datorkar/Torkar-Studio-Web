@@ -1,6 +1,8 @@
 ---
 title: "Skeletal Mesh Assets"
 date: 2026-12-22T00:04:00Z
+summary: "LODs, material sections and modular characters."
+cover: "/images/unreal/30.png"
 tags: ["unreal", "meshes"]
 ---
 Skeletal meshes are 3D assets that are skinned to a skeleton. They are unique in that they have a lot of deformation and movement, and are different in setup and optimization compared to Static Meshes.

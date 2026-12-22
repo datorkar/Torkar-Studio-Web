@@ -1,6 +1,8 @@
 ---
 title: "Static Mesh Assets"
 date: 2026-12-22T00:03:00Z
+summary: "LODs, Nanite, fallback meshes and material slots."
+cover: "/images/unreal/35.png"
 tags: ["unreal", "meshes"]
 ---
 Static Meshes are 3D assets that are one of the most used assets in games. They are geometry (triangles and vertices) and can have various other data associated with rendering them.

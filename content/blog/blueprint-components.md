@@ -1,6 +1,8 @@
 ---
 title: "Blueprint Components"
 date: 2026-12-22T00:06:00Z
+summary: "Scene and Actor Components, and when to use which."
+cover: "/images/unreal/18.png"
 tags: ["unreal", "blueprints"]
 ---
 Components come in two main flavors: Actor Components and Scene Components (which are Actor Components with a transform). Both are always placed inside an Actor. Making custom components is not something fundamental, and you probably won’t need to, so I’m not going to spend a lot of time explaining them.

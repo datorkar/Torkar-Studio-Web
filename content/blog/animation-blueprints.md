@@ -1,6 +1,8 @@
 ---
 title: "Animation Blueprints"
 date: 2026-12-22T00:05:00Z
+summary: "Keeping the Event Graph lean and the Anim Graph on the Fast Path."
+cover: "/images/unreal/22.png"
 tags: ["unreal", "animation"]
 ---
 Animation Blueprints are Blueprints that contain two separate Graphs for controlling Animations. The Event Graph and the Animation Graph. All optimizations in either will benefit the CPU.

@@ -1,6 +1,8 @@
 ---
 title: "Textures"
 date: 2026-12-22T00:01:00Z
+summary: "Mips, streaming, compression and LOD bias."
+cover: "/images/unreal/46.png"
 tags: ["unreal", "textures"]
 ---
 Textures contain data that is mostly used in materials. We use textures for Color, Roughness, Normals and possibly Height, Metallic, Cloth Fuzz, Subsurface, Opacity and many other possible material properties. We want these to be as low in resolution as possible without breaking the believability of the material you are creating. Meanwhile most of these are streamed in from disk when needed and do so very quickly.

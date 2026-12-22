@@ -1,6 +1,8 @@
 ---
 title: "Blueprint Actors"
 date: 2026-12-22T00:07:00Z
+summary: "Construction Script, Tick, events and the nodes that cost you."
+cover: "/images/unreal/06.png"
 tags: ["unreal", "blueprints"]
 ---
 Blueprint Actors are perhaps the most used class in any Unreal game. They exist in the world, have Components, and all implement some of these main Events listed below.

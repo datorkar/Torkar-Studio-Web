@@ -9,9 +9,6 @@
   <p class="tag-cloud">{{ range site.Taxonomies.tags.ByCount }}<a href="{{ .Page.RelPermalink }}">#{{ .Page.Title }} <small>{{ .Count }}</small></a> {{ end }}</p>
   {{ end }}
   {{ if not .Pages }}<p>Nothing here yet.</p>{{ end }}
-  {{ range .Pages.GroupByDate "2006" }}
-    <h2 class="year">{{ .Key }}</h2>
-    {{ partial "post-list.html" .Pages }}
-  {{ end }}
+  <div class="grid">{{ range .Pages }}{{ partial "work-card.html" . }}{{ end }}</div>
 {{ end }}
 {{ end }}

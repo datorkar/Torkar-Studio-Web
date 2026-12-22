@@ -1,6 +1,8 @@
 ---
 title: "Materials"
 date: 2026-12-22T00:02:00Z
+summary: "Node cost, shader permutations and translucency."
+cover: "/images/unreal/42.png"
 tags: ["unreal", "materials"]
 ---
 Materials define the way triangles render their pixels. Think of them as functions that return specific colors and values that are then used to decide what final color the pixel on your screen will become, also depending on lighting and reflections. It all runs on the GPU.
