@@ -16,7 +16,7 @@
   (images.Text $title (dict "color" "#ffffff" "size" $size "x" 340 "y" $y)) }}
 {{- /* home and about: just the logo, centred */ -}}
 {{- if or .IsHome (eq .RelPermalink "/about/") }}
-  {{- $logo := (resources.Get "images/logo.png").Resize "700x png" }}
+  {{- $logo := (resources.Get "images/logo-large.png").Resize "700x png" }}
   {{- $filters = slice
     (images.Overlay (resources.Get "images/og-overlay.png") 0 0)
     (images.Overlay $logo 250 (int (div (sub 630 $logo.Height) 2))) }}
