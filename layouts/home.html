@@ -26,7 +26,7 @@
 {{ end }}
 {{ with $posts }}
 <section>
-  <h2 class="section-title">Notes <a href="{{ "blog/" | relURL }}">All notes</a></h2>
+  <h2 class="section-title">Blog <a href="{{ "blog/" | relURL }}">All posts</a></h2>
   <div class="grid">{{ range first 6 . }}{{ partial "work-card.html" . }}{{ end }}</div>
 </section>
 {{ end }}
