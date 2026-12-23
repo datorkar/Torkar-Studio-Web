@@ -1,14 +1,19 @@
-{{- /* 1200x630 social preview: logo, page title and, if there is one, the cover image */ -}}
-{{- $filters := slice (images.Overlay ((resources.Get "images/logo.png").Resize "x96") 60 46) }}
-{{- $title := cond .IsHome site.Params.role .Title }}
-{{- $filters = $filters | append (images.Text $title (dict "color" "#e6e8ee" "size" 52 "x" 60 "y" 170)) }}
+{{- /* 1200x630 social preview: cover image full bleed, logo top left, title beside it */ -}}
+{{- $filters := slice }}
 {{- with .Params.cover }}
   {{- with resources.Get (strings.TrimPrefix "/" .) }}
-    {{- $scale := math.Min (div 1080.0 .Width) (div 340.0 .Height) }}
-    {{- $shot := .Resize (printf "%dx%d png" (int (mul .Width $scale)) (int (mul .Height $scale))) }}
-    {{- $filters = $filters | append (images.Overlay $shot (int (div (sub 1200 $shot.Width) 2)) 260) }}
+    {{- $filters = $filters | append (images.Overlay (.Fill "1200x630 TopLeft png") 0 0) }}
   {{- end }}
 {{- end }}
+{{- $title := cond .IsHome site.Params.role .Title }}
+{{- /* smaller type keeps long titles on one line */ -}}
+{{- $size := cond (gt (len $title) 30) 40 48 }}
+{{- $y := 70 }}
+{{- $filters = $filters | append
+  (images.Overlay (resources.Get "images/og-overlay.png") 0 0)
+  (images.Overlay ((resources.Get "images/logo.png").Resize "x96") 48 44)
+  (images.Text $title (dict "color" "#000000" "size" $size "x" 343 "y" (add $y 3)))
+  (images.Text $title (dict "color" "#ffffff" "size" $size "x" 340 "y" $y)) }}
 {{- $og := (resources.Get "images/og-base.png").Filter $filters }}
 <meta property="og:image" content="{{ $og.Permalink }}">
   <meta property="og:image:width" content="1200">
