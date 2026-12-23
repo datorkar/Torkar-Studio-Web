@@ -1,6 +1,7 @@
 ---
 title: "Static Mesh Assets"
 date: 2026-12-22T00:03:00Z
+description: "Optimizing Static Meshes in Unreal: choosing LOD counts and triangle budgets, enabling Nanite, setting up fallback meshes and material slots."
 summary: "LODs, Nanite, fallback meshes and material slots."
 cover: "/images/unreal/35.png"
 tags: ["unreal", "meshes"]

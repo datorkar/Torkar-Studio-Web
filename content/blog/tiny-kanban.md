@@ -1,6 +1,7 @@
 ---
 title: "Claude made a tiny kanban board for me"
 date: 2026-12-22T15:51:36Z
+description: "Tiny Kanban is a small desktop kanban board with one sentence per card, timers and multiple boards, built by Claude to my design. No account needed."
 summary: "A small desktop kanban board with one sentence per card."
 cover: "/images/tiny-kanban.png"
 tags: ["tools", "ai"]

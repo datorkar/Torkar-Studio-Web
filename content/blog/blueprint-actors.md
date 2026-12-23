@@ -1,6 +1,7 @@
 ---
 title: "Blueprint Actors"
 date: 2026-12-22T00:07:00Z
+description: "Unreal Blueprint Actor performance: Construction Script, Begin Play, Tick, Event Dispatchers, casting, timelines, traces and pure functions."
 summary: "Construction Script, Tick, events and the nodes that cost you."
 cover: "/images/unreal/06.png"
 tags: ["unreal", "blueprints"]

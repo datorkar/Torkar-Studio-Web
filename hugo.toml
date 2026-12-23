@@ -40,3 +40,12 @@ enableRobotsTXT = true
   unsafe = true               # allows raw HTML (e.g. video embeds) in markdown
 [markup.highlight]
   style = "github-dark"
+
+# let templates process images that live in static/ (used for social previews)
+[module]
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "static/images"
+    target = "assets/images"

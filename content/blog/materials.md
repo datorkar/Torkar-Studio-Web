@@ -1,6 +1,7 @@
 ---
 title: "Materials"
 date: 2026-12-22T00:02:00Z
+description: "Optimizing Unreal materials: expensive nodes, shader permutations, usage flags, static switches and the settings that make translucency cheaper."
 summary: "Node cost, shader permutations and translucency."
 cover: "/images/unreal/42.png"
 tags: ["unreal", "materials"]

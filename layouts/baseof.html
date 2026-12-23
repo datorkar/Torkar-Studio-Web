@@ -8,11 +8,11 @@
   <meta name="description" content="{{ $desc }}">
   <meta property="og:description" content="{{ $desc }}">
   <meta property="og:site_name" content="{{ site.Params.name }}">
-  <meta name="twitter:card" content="{{ if .Params.cover }}summary_large_image{{ else }}summary{{ end }}">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:title" content="{{ .Title }}">
   <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
   <meta property="og:url" content="{{ .Permalink }}">
-  {{ with .Params.cover }}<meta property="og:image" content="{{ strings.TrimPrefix "/" . | absURL }}">{{ end }}
+  {{ partial "og-image.html" . }}
   <link rel="icon" type="image/png" href="{{ "images/favicon.png" | relURL }}">
   {{ range .AlternativeOutputFormats -}}
   <link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ site.Title }}">

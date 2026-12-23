@@ -1,6 +1,7 @@
 ---
 title: "Blueprint Components"
 date: 2026-12-22T00:06:00Z
+description: "How Scene Components and Actor Components differ in Unreal, when to use each, and why extra attached transforms cost performance."
 summary: "Scene and Actor Components, and when to use which."
 cover: "/images/unreal/18.png"
 tags: ["unreal", "blueprints"]

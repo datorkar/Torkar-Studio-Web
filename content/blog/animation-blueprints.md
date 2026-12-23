@@ -1,6 +1,7 @@
 ---
 title: "Animation Blueprints"
 date: 2026-12-22T00:05:00Z
+description: "Optimizing Unreal Animation Blueprints: what belongs in the Event Graph and the Anim Graph, pulling data safely and staying on the Fast Path."
 summary: "Keeping the Event Graph lean and the Anim Graph on the Fast Path."
 cover: "/images/unreal/22.png"
 tags: ["unreal", "animation"]

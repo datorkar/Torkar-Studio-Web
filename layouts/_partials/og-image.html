@@ -1,0 +1,15 @@
+{{- /* 1200x630 social preview: logo, page title and, if there is one, the cover image */ -}}
+{{- $filters := slice (images.Overlay ((resources.Get "images/logo.png").Resize "x96") 60 46) }}
+{{- $title := cond .IsHome site.Params.role .Title }}
+{{- $filters = $filters | append (images.Text $title (dict "color" "#e6e8ee" "size" 52 "x" 60 "y" 170)) }}
+{{- with .Params.cover }}
+  {{- with resources.Get (strings.TrimPrefix "/" .) }}
+    {{- $scale := math.Min (div 1080.0 .Width) (div 340.0 .Height) }}
+    {{- $shot := .Resize (printf "%dx%d png" (int (mul .Width $scale)) (int (mul .Height $scale))) }}
+    {{- $filters = $filters | append (images.Overlay $shot (int (div (sub 1200 $shot.Width) 2)) 260) }}
+  {{- end }}
+{{- end }}
+{{- $og := (resources.Get "images/og-base.png").Filter $filters }}
+<meta property="og:image" content="{{ $og.Permalink }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">

@@ -1,6 +1,7 @@
 ---
 title: "Textures"
 date: 2026-12-22T00:01:00Z
+description: "Keeping Unreal textures small in memory and on disk: mips and streaming, Oodle compression, RDO settings and using LOD Bias to drop resolution."
 summary: "Mips, streaming, compression and LOD bias."
 cover: "/images/unreal/46.png"
 tags: ["unreal", "textures"]

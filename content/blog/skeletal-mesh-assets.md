@@ -1,6 +1,7 @@
 ---
 title: "Skeletal Mesh Assets"
 date: 2026-12-22T00:04:00Z
+description: "Optimizing Skeletal Meshes in Unreal: setting up LODs, removing material sections at distance, reduction settings and modular characters."
 summary: "LODs, material sections and modular characters."
 cover: "/images/unreal/30.png"
 tags: ["unreal", "meshes"]
